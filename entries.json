@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-11-29",
+      "words": [
+        {
+          "es": "la tintorería",
+          "en": "dry cleaner's"
+        },
+        {
+          "es": "el chaleco",
+          "en": "vest"
+        },
+        {
+          "es": "la gorra",
+          "en": "cap (baseball cap)"
+        },
+        {
+          "es": "la pista de hielo",
+          "en": "ice rink"
+        },
+        {
+          "es": "el chocolate caliente",
+          "en": "hot chocolate"
+        },
+        {
+          "es": "la bata",
+          "en": "bathrobe"
+        },
+        {
+          "es": "el perchero",
+          "en": "coat rack"
+        },
+        {
+          "es": "el abono",
+          "en": "pass (season/transport pass)"
+        },
+        {
+          "es": "la caja fuerte",
+          "en": "safe (strongbox)"
+        },
+        {
+          "es": "el destornillador",
+          "en": "screwdriver"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¿A qué hora cierra la tintorería?",
+          "en": "What time does the dry cleaner's close?"
+        },
+        {
+          "es": "Voy a recoger mi abrigo de la tintorería.",
+          "en": "I'm going to pick up my coat from the dry cleaner's."
+        },
+        {
+          "es": "¿Hay una pista de hielo cerca de aquí?",
+          "en": "Is there an ice rink near here?"
+        },
+        {
+          "es": "Me apetece un chocolate caliente con churros.",
+          "en": "I feel like a hot chocolate with churros."
+        },
+        {
+          "es": "Puedes dejar tu chaqueta en el perchero.",
+          "en": "You can leave your jacket on the coat rack."
+        },
+        {
+          "es": "¿Dónde puedo comprar un abono mensual?",
+          "en": "Where can I buy a monthly pass?"
+        },
+        {
+          "es": "Guarda el pasaporte en la caja fuerte de la habitación.",
+          "en": "Keep your passport in the room safe."
+        },
+        {
+          "es": "¿Me prestas un destornillador un momento?",
+          "en": "Can you lend me a screwdriver for a moment?"
+        },
+        {
+          "es": "Ponte el chaleco, que hace frío.",
+          "en": "Put on your vest, it's cold."
+        },
+        {
+          "es": "Me he dejado la gorra en el coche.",
+          "en": "I've left my cap in the car."
+        }
+      ]
+    },
+    {
       "date": "2026-11-28",
       "words": [
         {
