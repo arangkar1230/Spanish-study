@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-11-30",
+      "words": [
+        {
+          "es": "la cena de empresa",
+          "en": "company dinner"
+        },
+        {
+          "es": "el amigo invisible",
+          "en": "Secret Santa"
+        },
+        {
+          "es": "el adorno",
+          "en": "decoration / ornament"
+        },
+        {
+          "es": "el papel de regalo",
+          "en": "wrapping paper"
+        },
+        {
+          "es": "la lotería",
+          "en": "lottery"
+        },
+        {
+          "es": "el brindis",
+          "en": "toast (with drinks)"
+        },
+        {
+          "es": "la cuenta atrás",
+          "en": "countdown"
+        },
+        {
+          "es": "el propósito de Año Nuevo",
+          "en": "New Year's resolution"
+        },
+        {
+          "es": "reunirse",
+          "en": "to get together / to meet"
+        },
+        {
+          "es": "el aguinaldo",
+          "en": "Christmas bonus"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¿Vienes a la cena de empresa el viernes?",
+          "en": "Are you coming to the company dinner on Friday?"
+        },
+        {
+          "es": "Este año hacemos el amigo invisible en la oficina.",
+          "en": "This year we're doing Secret Santa at the office."
+        },
+        {
+          "es": "¿Cuánto nos gastamos en el amigo invisible?",
+          "en": "How much are we spending on Secret Santa?"
+        },
+        {
+          "es": "¿Me ayudas a poner los adornos?",
+          "en": "Can you help me put up the decorations?"
+        },
+        {
+          "es": "Se me ha acabado el papel de regalo.",
+          "en": "I've run out of wrapping paper."
+        },
+        {
+          "es": "¿Compartimos un décimo de lotería?",
+          "en": "Shall we share a lottery ticket?"
+        },
+        {
+          "es": "Quiero hacer un brindis por todos vosotros.",
+          "en": "I'd like to make a toast to all of you."
+        },
+        {
+          "es": "Ya empieza la cuenta atrás para las vacaciones.",
+          "en": "The countdown to the holidays has begun."
+        },
+        {
+          "es": "Mi propósito de Año Nuevo es hablar más español.",
+          "en": "My New Year's resolution is to speak more Spanish."
+        },
+        {
+          "es": "En Nochebuena se reúne toda la familia.",
+          "en": "The whole family gets together on Christmas Eve."
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "words": [
         {
