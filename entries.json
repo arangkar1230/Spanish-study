@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-01",
+      "words": [
+        {
+          "es": "el bocadillo",
+          "en": "sandwich (on a baguette)"
+        },
+        {
+          "es": "la ferretería",
+          "en": "hardware store"
+        },
+        {
+          "es": "el mando a distancia",
+          "en": "remote control"
+        },
+        {
+          "es": "el atajo",
+          "en": "shortcut"
+        },
+        {
+          "es": "la sala de espera",
+          "en": "waiting room"
+        },
+        {
+          "es": "el sobrino",
+          "en": "nephew"
+        },
+        {
+          "es": "aguantar",
+          "en": "to put up with, to stand"
+        },
+        {
+          "es": "acostumbrarse",
+          "en": "to get used to"
+        },
+        {
+          "es": "el pañuelo",
+          "en": "tissue, handkerchief"
+        },
+        {
+          "es": "la lavandería",
+          "en": "laundromat"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¿Me pones un bocadillo de jamón, por favor?",
+          "en": "Can I have a ham sandwich, please?"
+        },
+        {
+          "es": "¿Hay una ferretería por aquí cerca?",
+          "en": "Is there a hardware store near here?"
+        },
+        {
+          "es": "¿Has visto el mando a distancia?",
+          "en": "Have you seen the remote control?"
+        },
+        {
+          "es": "Si vamos por este atajo, llegamos antes.",
+          "en": "If we take this shortcut, we'll get there sooner."
+        },
+        {
+          "es": "Puede sentarse en la sala de espera; enseguida le llaman.",
+          "en": "You can sit in the waiting room; they'll call you shortly."
+        },
+        {
+          "es": "Todavía no me acostumbro al horario español.",
+          "en": "I'm still not used to the Spanish schedule."
+        },
+        {
+          "es": "No aguanto más este frío.",
+          "en": "I can't stand this cold anymore."
+        },
+        {
+          "es": "¿Tienes un pañuelo de papel?",
+          "en": "Do you have a tissue?"
+        },
+        {
+          "es": "Este fin de semana viene mi sobrino a visitarnos.",
+          "en": "My nephew is coming to visit us this weekend."
+        },
+        {
+          "es": "Voy a la lavandería porque se me ha roto la lavadora.",
+          "en": "I'm going to the laundromat because my washing machine broke."
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "words": [
         {
