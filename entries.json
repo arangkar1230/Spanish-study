@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-02",
+      "words": [
+        {
+          "es": "el ascenso",
+          "en": "promotion (at work)"
+        },
+        {
+          "es": "la nómina",
+          "en": "payroll; pay slip"
+        },
+        {
+          "es": "el becario / la becaria",
+          "en": "intern"
+        },
+        {
+          "es": "el orden del día",
+          "en": "agenda (of a meeting)"
+        },
+        {
+          "es": "el borrador",
+          "en": "draft"
+        },
+        {
+          "es": "el vagón",
+          "en": "train car, carriage"
+        },
+        {
+          "es": "el transbordo",
+          "en": "transfer (changing trains/lines)"
+        },
+        {
+          "es": "la escala",
+          "en": "layover, stopover"
+        },
+        {
+          "es": "el alargador",
+          "en": "extension cord"
+        },
+        {
+          "es": "la rueda pinchada",
+          "en": "flat tire"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¡Enhorabuena por el ascenso!",
+          "en": "Congratulations on the promotion!"
+        },
+        {
+          "es": "¿Cuándo llega la nómina este mes?",
+          "en": "When does the pay come in this month?"
+        },
+        {
+          "es": "El becario nuevo empieza el lunes.",
+          "en": "The new intern starts on Monday."
+        },
+        {
+          "es": "¿Qué hay en el orden del día?",
+          "en": "What's on the agenda?"
+        },
+        {
+          "es": "Te mando el borrador esta tarde.",
+          "en": "I'll send you the draft this afternoon."
+        },
+        {
+          "es": "Nuestros asientos están en el vagón cinco.",
+          "en": "Our seats are in car five."
+        },
+        {
+          "es": "¿Tengo que hacer transbordo?",
+          "en": "Do I have to change trains?"
+        },
+        {
+          "es": "Tenemos una escala de dos horas en Madrid.",
+          "en": "We have a two-hour layover in Madrid."
+        },
+        {
+          "es": "¿Tienes un alargador? El cable no llega.",
+          "en": "Do you have an extension cord? The cable doesn't reach."
+        },
+        {
+          "es": "Llego tarde, tengo una rueda pinchada.",
+          "en": "I'm running late, I have a flat tire."
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "words": [
         {
