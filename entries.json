@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-03",
+      "words": [
+        {
+          "es": "el proveedor",
+          "en": "the supplier"
+        },
+        {
+          "es": "las horas extra",
+          "en": "overtime"
+        },
+        {
+          "es": "la fecha de caducidad",
+          "en": "the expiration date"
+        },
+        {
+          "es": "el microondas",
+          "en": "the microwave"
+        },
+        {
+          "es": "el congelador",
+          "en": "the freezer"
+        },
+        {
+          "es": "la farmacia de guardia",
+          "en": "the on-duty pharmacy"
+        },
+        {
+          "es": "el chubasquero",
+          "en": "the raincoat"
+        },
+        {
+          "es": "la helada",
+          "en": "the frost"
+        },
+        {
+          "es": "la sábana",
+          "en": "the (bed) sheet"
+        },
+        {
+          "es": "la prórroga",
+          "en": "the extension (of a deadline)"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "Tenemos que llamar al proveedor; el pedido no ha llegado.",
+          "en": "We have to call the supplier; the order hasn't arrived."
+        },
+        {
+          "es": "Esta semana he hecho muchas horas extra.",
+          "en": "I've worked a lot of overtime this week."
+        },
+        {
+          "es": "Mira la fecha de caducidad antes de comprarlo.",
+          "en": "Check the expiration date before you buy it."
+        },
+        {
+          "es": "¿Puedo usar el microondas un momento?",
+          "en": "Can I use the microwave for a moment?"
+        },
+        {
+          "es": "Guarda la carne en el congelador, por favor.",
+          "en": "Put the meat in the freezer, please."
+        },
+        {
+          "es": "¿Sabes dónde está la farmacia de guardia?",
+          "en": "Do you know where the on-duty pharmacy is?"
+        },
+        {
+          "es": "Llévate el chubasquero, que va a llover.",
+          "en": "Take your raincoat, it's going to rain."
+        },
+        {
+          "es": "Ten cuidado, esta mañana hay helada en la carretera.",
+          "en": "Be careful, there's frost on the road this morning."
+        },
+        {
+          "es": "Hoy toca cambiar las sábanas.",
+          "en": "Today it's time to change the sheets."
+        },
+        {
+          "es": "¿Podemos pedir una prórroga para el informe?",
+          "en": "Can we ask for an extension for the report?"
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "words": [
         {
