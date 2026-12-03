@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-04",
+      "words": [
+        {
+          "es": "el martillo",
+          "en": "hammer"
+        },
+        {
+          "es": "el clavo",
+          "en": "nail"
+        },
+        {
+          "es": "el tornillo",
+          "en": "screw"
+        },
+        {
+          "es": "el taladro",
+          "en": "drill"
+        },
+        {
+          "es": "la caja de herramientas",
+          "en": "toolbox"
+        },
+        {
+          "es": "el electricista",
+          "en": "electrician"
+        },
+        {
+          "es": "la tubería",
+          "en": "pipe"
+        },
+        {
+          "es": "la fuga",
+          "en": "leak"
+        },
+        {
+          "es": "el moho",
+          "en": "mold"
+        },
+        {
+          "es": "medir",
+          "en": "to measure"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¿Me prestas el martillo un momento?",
+          "en": "Can you lend me the hammer for a moment?"
+        },
+        {
+          "es": "Necesito un clavo para colgar este cuadro.",
+          "en": "I need a nail to hang this picture."
+        },
+        {
+          "es": "Este tornillo está flojo.",
+          "en": "This screw is loose."
+        },
+        {
+          "es": "¿Tienes un taladro que me puedas dejar?",
+          "en": "Do you have a drill you could lend me?"
+        },
+        {
+          "es": "La caja de herramientas está debajo del fregadero.",
+          "en": "The toolbox is under the kitchen sink."
+        },
+        {
+          "es": "Hay que llamar a un electricista.",
+          "en": "We need to call an electrician."
+        },
+        {
+          "es": "Creo que hay una fuga en la tubería.",
+          "en": "I think there's a leak in the pipe."
+        },
+        {
+          "es": "Hay moho en el techo del baño.",
+          "en": "There's mold on the bathroom ceiling."
+        },
+        {
+          "es": "¿Puedes medir la ventana antes de comprar las cortinas?",
+          "en": "Can you measure the window before buying the curtains?"
+        },
+        {
+          "es": "¿Cuánto tiempo va a tardar la reparación?",
+          "en": "How long will the repair take?"
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "words": [
         {
