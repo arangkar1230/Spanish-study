@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-05",
+      "words": [
+        {
+          "es": "el neumático",
+          "en": "tire"
+        },
+        {
+          "es": "el parabrisas",
+          "en": "windshield"
+        },
+        {
+          "es": "arrancar",
+          "en": "to start (an engine)"
+        },
+        {
+          "es": "el freno",
+          "en": "brake"
+        },
+        {
+          "es": "el intermitente",
+          "en": "turn signal / blinker"
+        },
+        {
+          "es": "averiarse",
+          "en": "to break down"
+        },
+        {
+          "es": "el seguro",
+          "en": "insurance"
+        },
+        {
+          "es": "la matrícula",
+          "en": "license plate"
+        },
+        {
+          "es": "la rotonda",
+          "en": "roundabout"
+        },
+        {
+          "es": "pinchar",
+          "en": "to get a flat tire / to puncture"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "El coche no arranca esta mañana.",
+          "en": "The car won't start this morning."
+        },
+        {
+          "es": "Creo que se me ha pinchado una rueda.",
+          "en": "I think I've got a flat tire."
+        },
+        {
+          "es": "¿Puede revisar la presión de los neumáticos?",
+          "en": "Can you check the tire pressure?"
+        },
+        {
+          "es": "En la rotonda, toma la segunda salida.",
+          "en": "At the roundabout, take the second exit."
+        },
+        {
+          "es": "No olvides poner el intermitente.",
+          "en": "Don't forget to use your turn signal."
+        },
+        {
+          "es": "Los frenos hacen un ruido raro.",
+          "en": "The brakes are making a strange noise."
+        },
+        {
+          "es": "Se nos averió el coche en la autopista.",
+          "en": "Our car broke down on the highway."
+        },
+        {
+          "es": "¿El seguro cubre los daños?",
+          "en": "Does the insurance cover the damage?"
+        },
+        {
+          "es": "Hay que limpiar el parabrisas; no veo nada.",
+          "en": "We need to clean the windshield; I can't see anything."
+        },
+        {
+          "es": "¿Cuál es la matrícula de tu coche?",
+          "en": "What's your car's license plate number?"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "words": [
         {
