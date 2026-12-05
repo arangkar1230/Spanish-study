@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-06",
+      "words": [
+        {
+          "es": "el árbitro",
+          "en": "referee"
+        },
+        {
+          "es": "el empate",
+          "en": "tie / draw"
+        },
+        {
+          "es": "el marcador",
+          "en": "scoreboard / score"
+        },
+        {
+          "es": "la afición",
+          "en": "fans / supporters"
+        },
+        {
+          "es": "la grada",
+          "en": "stands (in a stadium)"
+        },
+        {
+          "es": "el campeonato",
+          "en": "championship"
+        },
+        {
+          "es": "torcerse",
+          "en": "to twist / sprain (a joint)"
+        },
+        {
+          "es": "el esguince",
+          "en": "sprain"
+        },
+        {
+          "es": "la venda",
+          "en": "bandage"
+        },
+        {
+          "es": "la muleta",
+          "en": "crutch"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¿Vemos el partido juntos esta noche?",
+          "en": "Shall we watch the match together tonight?"
+        },
+        {
+          "es": "El árbitro no ha pitado el penalti.",
+          "en": "The referee didn't call the penalty."
+        },
+        {
+          "es": "Al final quedaron en empate.",
+          "en": "In the end it was a draw."
+        },
+        {
+          "es": "¿Cómo va el marcador?",
+          "en": "What's the score?"
+        },
+        {
+          "es": "La afición estaba muy contenta después del gol.",
+          "en": "The fans were very happy after the goal."
+        },
+        {
+          "es": "Nos sentamos en la grada de arriba.",
+          "en": "We sat in the upper stands."
+        },
+        {
+          "es": "¿Quién crees que va a ganar el campeonato?",
+          "en": "Who do you think is going to win the championship?"
+        },
+        {
+          "es": "Me torcí el tobillo jugando al fútbol.",
+          "en": "I twisted my ankle playing soccer."
+        },
+        {
+          "es": "El médico dice que es solo un esguince.",
+          "en": "The doctor says it's just a sprain."
+        },
+        {
+          "es": "Tengo que llevar una venda y usar muletas unos días.",
+          "en": "I have to wear a bandage and use crutches for a few days."
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "words": [
         {
