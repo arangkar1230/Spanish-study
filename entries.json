@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-07",
+      "words": [
+        {
+          "es": "el columpio",
+          "en": "swing (playground)"
+        },
+        {
+          "es": "el tobogán",
+          "en": "slide (playground)"
+        },
+        {
+          "es": "la guardería",
+          "en": "daycare, nursery"
+        },
+        {
+          "es": "el pañal",
+          "en": "diaper"
+        },
+        {
+          "es": "el chupete",
+          "en": "pacifier"
+        },
+        {
+          "es": "la cuna",
+          "en": "crib"
+        },
+        {
+          "es": "el chiste",
+          "en": "joke"
+        },
+        {
+          "es": "bromear",
+          "en": "to joke, to kid around"
+        },
+        {
+          "es": "despistado",
+          "en": "absent-minded, scatterbrained"
+        },
+        {
+          "es": "terco",
+          "en": "stubborn"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¿Hay un parque con columpios cerca de aquí?",
+          "en": "Is there a park with swings near here?"
+        },
+        {
+          "es": "Los niños no se cansan de tirarse por el tobogán.",
+          "en": "The kids never get tired of going down the slide."
+        },
+        {
+          "es": "Dejo a mi hija en la guardería a las ocho.",
+          "en": "I drop my daughter off at daycare at eight."
+        },
+        {
+          "es": "¿Dónde puedo cambiarle el pañal al bebé?",
+          "en": "Where can I change the baby's diaper?"
+        },
+        {
+          "es": "Se me ha olvidado el chupete en casa.",
+          "en": "I've left the pacifier at home."
+        },
+        {
+          "es": "¡Qué chiste tan malo!",
+          "en": "What a bad joke!"
+        },
+        {
+          "es": "No te enfades, solo estaba bromeando.",
+          "en": "Don't get upset, I was only joking."
+        },
+        {
+          "es": "Perdona, hoy estoy un poco despistado.",
+          "en": "Sorry, I'm a bit absent-minded today."
+        },
+        {
+          "es": "Mi hermano es muy terco y nunca cambia de opinión.",
+          "en": "My brother is very stubborn and never changes his mind."
+        },
+        {
+          "es": "¿Me echas una mano un momento?",
+          "en": "Can you give me a hand for a moment?"
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "words": [
         {
