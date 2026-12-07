@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-08",
+      "words": [
+        {
+          "es": "la nevada",
+          "en": "snowfall"
+        },
+        {
+          "es": "el copo de nieve",
+          "en": "snowflake"
+        },
+        {
+          "es": "el muñeco de nieve",
+          "en": "snowman"
+        },
+        {
+          "es": "derretirse",
+          "en": "to melt"
+        },
+        {
+          "es": "congelado",
+          "en": "frozen"
+        },
+        {
+          "es": "patinar",
+          "en": "to skate"
+        },
+        {
+          "es": "el trineo",
+          "en": "sled"
+        },
+        {
+          "es": "la bota",
+          "en": "boot"
+        },
+        {
+          "es": "el abeto",
+          "en": "fir tree"
+        },
+        {
+          "es": "decorar",
+          "en": "to decorate"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "Anoche hubo una nevada muy fuerte.",
+          "en": "There was a very heavy snowfall last night."
+        },
+        {
+          "es": "¡Mira, está nevando!",
+          "en": "Look, it's snowing!"
+        },
+        {
+          "es": "Los niños hicieron un muñeco de nieve en el parque.",
+          "en": "The kids made a snowman in the park."
+        },
+        {
+          "es": "Ten cuidado, el suelo está congelado.",
+          "en": "Be careful, the ground is frozen."
+        },
+        {
+          "es": "La nieve se derrite rápido con el sol.",
+          "en": "The snow melts quickly in the sun."
+        },
+        {
+          "es": "¿Sabes patinar sobre hielo?",
+          "en": "Do you know how to ice-skate?"
+        },
+        {
+          "es": "Necesito unas botas impermeables para el invierno.",
+          "en": "I need some waterproof boots for the winter."
+        },
+        {
+          "es": "Vamos a decorar el abeto este fin de semana.",
+          "en": "We're going to decorate the fir tree this weekend."
+        },
+        {
+          "es": "¿Quieres bajar la colina en trineo?",
+          "en": "Do you want to go down the hill on a sled?"
+        },
+        {
+          "es": "Cada copo de nieve es diferente.",
+          "en": "Every snowflake is different."
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "words": [
         {
