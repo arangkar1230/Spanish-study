@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-09",
+      "words": [
+        {
+          "es": "el rotulador",
+          "en": "marker (felt-tip pen)"
+        },
+        {
+          "es": "el subrayador",
+          "en": "highlighter"
+        },
+        {
+          "es": "la goma de borrar",
+          "en": "eraser"
+        },
+        {
+          "es": "la regla",
+          "en": "ruler"
+        },
+        {
+          "es": "el archivador",
+          "en": "filing cabinet; binder"
+        },
+        {
+          "es": "el sacapuntas",
+          "en": "pencil sharpener"
+        },
+        {
+          "es": "el calendario de Adviento",
+          "en": "Advent calendar"
+        },
+        {
+          "es": "el belén",
+          "en": "nativity scene"
+        },
+        {
+          "es": "la guirnalda",
+          "en": "garland"
+        },
+        {
+          "es": "el mazapán",
+          "en": "marzipan"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¿Me prestas un rotulador?",
+          "en": "Can you lend me a marker?"
+        },
+        {
+          "es": "Subraya lo más importante con el subrayador.",
+          "en": "Highlight the most important part with the highlighter."
+        },
+        {
+          "es": "¿Tienes un sacapuntas? Se me rompió la punta.",
+          "en": "Do you have a sharpener? My pencil tip broke."
+        },
+        {
+          "es": "Los contratos están en el archivador.",
+          "en": "The contracts are in the filing cabinet."
+        },
+        {
+          "es": "Necesito una regla para medir esto.",
+          "en": "I need a ruler to measure this."
+        },
+        {
+          "es": "Cada mañana abrimos una ventanita del calendario de Adviento.",
+          "en": "Every morning we open a little window of the Advent calendar."
+        },
+        {
+          "es": "Mi abuela pone el belén en el salón.",
+          "en": "My grandmother puts the nativity scene in the living room."
+        },
+        {
+          "es": "¿Me ayudas a colgar la guirnalda?",
+          "en": "Can you help me hang the garland?"
+        },
+        {
+          "es": "No me gusta mucho el mazapán.",
+          "en": "I don't really like marzipan."
+        },
+        {
+          "es": "Avísame cuando termines.",
+          "en": "Let me know when you finish."
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "words": [
         {
