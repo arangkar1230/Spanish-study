@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-10",
+      "words": [
+        {
+          "es": "la comisión",
+          "en": "fee; commission"
+        },
+        {
+          "es": "el préstamo",
+          "en": "loan"
+        },
+        {
+          "es": "la tarjeta de crédito",
+          "en": "credit card"
+        },
+        {
+          "es": "la hipoteca",
+          "en": "mortgage"
+        },
+        {
+          "es": "el ingreso",
+          "en": "deposit; income"
+        },
+        {
+          "es": "ingresar",
+          "en": "to deposit (money)"
+        },
+        {
+          "es": "el justificante",
+          "en": "proof; receipt (document)"
+        },
+        {
+          "es": "el extracto",
+          "en": "bank statement"
+        },
+        {
+          "es": "la cuenta corriente",
+          "en": "checking account"
+        },
+        {
+          "es": "la deuda",
+          "en": "debt"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¿Cobran alguna comisión por esta operación?",
+          "en": "Do you charge any fee for this transaction?"
+        },
+        {
+          "es": "Quiero pedir un préstamo para comprar un coche.",
+          "en": "I want to apply for a loan to buy a car."
+        },
+        {
+          "es": "¿Aceptan tarjeta de crédito?",
+          "en": "Do you accept credit cards?"
+        },
+        {
+          "es": "Todavía estamos pagando la hipoteca.",
+          "en": "We're still paying off the mortgage."
+        },
+        {
+          "es": "Necesito ingresar este dinero en mi cuenta.",
+          "en": "I need to deposit this money into my account."
+        },
+        {
+          "es": "¿Me puede dar un justificante de pago?",
+          "en": "Could you give me a proof of payment?"
+        },
+        {
+          "es": "Puedo descargar el extracto del mes en la app.",
+          "en": "I can download the monthly statement in the app."
+        },
+        {
+          "es": "Me gustaría abrir una cuenta corriente.",
+          "en": "I'd like to open a checking account."
+        },
+        {
+          "es": "Por fin hemos pagado todas las deudas.",
+          "en": "We've finally paid off all our debts."
+        },
+        {
+          "es": "¿Cuánto tarda en llegar la transferencia?",
+          "en": "How long does the transfer take to arrive?"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "words": [
         {
