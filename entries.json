@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-11",
+      "words": [
+        {
+          "es": "el corte de pelo",
+          "en": "haircut"
+        },
+        {
+          "es": "las puntas",
+          "en": "the (hair) ends / tips"
+        },
+        {
+          "es": "el tinte",
+          "en": "hair dye"
+        },
+        {
+          "es": "teñirse",
+          "en": "to dye one's hair"
+        },
+        {
+          "es": "la raya",
+          "en": "the (hair) parting"
+        },
+        {
+          "es": "el cepillo",
+          "en": "brush (hairbrush)"
+        },
+        {
+          "es": "las pesas",
+          "en": "weights (gym)"
+        },
+        {
+          "es": "la esterilla",
+          "en": "exercise / yoga mat"
+        },
+        {
+          "es": "las agujetas",
+          "en": "muscle soreness (after exercise)"
+        },
+        {
+          "es": "darse de baja",
+          "en": "to cancel a membership / unsubscribe"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "Solo quiero cortarme las puntas, por favor.",
+          "en": "I just want a trim on the ends, please."
+        },
+        {
+          "es": "¿Cuánto cuesta un corte de pelo?",
+          "en": "How much does a haircut cost?"
+        },
+        {
+          "es": "¿Me hace la raya a la izquierda?",
+          "en": "Could you part my hair on the left?"
+        },
+        {
+          "es": "Estoy pensando en teñirme el pelo de castaño.",
+          "en": "I'm thinking of dyeing my hair brown."
+        },
+        {
+          "es": "¿Este tinte dura mucho?",
+          "en": "Does this dye last long?"
+        },
+        {
+          "es": "Hoy tengo agujetas en las piernas.",
+          "en": "My legs are sore today."
+        },
+        {
+          "es": "¿Dónde puedo dejar la esterilla?",
+          "en": "Where can I leave the mat?"
+        },
+        {
+          "es": "No levantes pesas sin calentar primero.",
+          "en": "Don't lift weights without warming up first."
+        },
+        {
+          "es": "Quiero darme de baja del gimnasio el mes que viene.",
+          "en": "I want to cancel my gym membership next month."
+        },
+        {
+          "es": "¿Me prestas tu cepillo un momento?",
+          "en": "Can I borrow your brush for a moment?"
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "words": [
         {
