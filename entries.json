@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-12",
+      "words": [
+        {
+          "es": "la Nochebuena",
+          "en": "Christmas Eve"
+        },
+        {
+          "es": "la Nochevieja",
+          "en": "New Year's Eve"
+        },
+        {
+          "es": "el sorteo",
+          "en": "draw, raffle"
+        },
+        {
+          "es": "la cesta de Navidad",
+          "en": "Christmas hamper"
+        },
+        {
+          "es": "el abrazo",
+          "en": "hug"
+        },
+        {
+          "es": "la sobremesa",
+          "en": "after-meal conversation at the table"
+        },
+        {
+          "es": "las campanadas",
+          "en": "the (clock) chimes, bell strokes"
+        },
+        {
+          "es": "la paga extra",
+          "en": "extra pay, bonus payment"
+        },
+        {
+          "es": "desear",
+          "en": "to wish"
+        },
+        {
+          "es": "abrazar",
+          "en": "to hug"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¿Dónde vas a pasar la Nochebuena?",
+          "en": "Where are you going to spend Christmas Eve?"
+        },
+        {
+          "es": "En Nochevieja cenamos en casa de mis padres.",
+          "en": "On New Year's Eve we have dinner at my parents' house."
+        },
+        {
+          "es": "¿Has comprado lotería para el sorteo de Navidad?",
+          "en": "Have you bought lottery tickets for the Christmas draw?"
+        },
+        {
+          "es": "La empresa nos ha regalado una cesta de Navidad.",
+          "en": "The company has given us a Christmas hamper."
+        },
+        {
+          "es": "Te mando un abrazo muy fuerte.",
+          "en": "I'm sending you a big hug."
+        },
+        {
+          "es": "En España, la sobremesa puede durar horas.",
+          "en": "In Spain, the after-meal chat can last for hours."
+        },
+        {
+          "es": "Comemos doce uvas con las campanadas.",
+          "en": "We eat twelve grapes with the midnight chimes."
+        },
+        {
+          "es": "Cobramos la paga extra en diciembre.",
+          "en": "We get the extra pay in December."
+        },
+        {
+          "es": "Te deseo unas felices fiestas.",
+          "en": "I wish you happy holidays."
+        },
+        {
+          "es": "Tengo ganas de abrazar a mi familia.",
+          "en": "I can't wait to hug my family."
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "words": [
         {
