@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-13",
+      "words": [
+        {
+          "es": "las luces de Navidad",
+          "en": "Christmas lights"
+        },
+        {
+          "es": "los Reyes Magos",
+          "en": "the Three Wise Men (Three Kings)"
+        },
+        {
+          "es": "el roscón de Reyes",
+          "en": "ring-shaped Three Kings' cake"
+        },
+        {
+          "es": "el polvorón",
+          "en": "crumbly Christmas shortbread"
+        },
+        {
+          "es": "el anfitrión / la anfitriona",
+          "en": "host / hostess"
+        },
+        {
+          "es": "el tique regalo",
+          "en": "gift receipt"
+        },
+        {
+          "es": "la estrella",
+          "en": "star"
+        },
+        {
+          "es": "el cava",
+          "en": "cava (Spanish sparkling wine)"
+        },
+        {
+          "es": "asar",
+          "en": "to roast"
+        },
+        {
+          "es": "la felicitación",
+          "en": "greeting (card); congratulations"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¿Vamos a ver las luces de Navidad esta noche?",
+          "en": "Shall we go see the Christmas lights tonight?"
+        },
+        {
+          "es": "¿Me puede dar un tique regalo, por favor?",
+          "en": "Could you give me a gift receipt, please?"
+        },
+        {
+          "es": "Los niños escriben la carta a los Reyes Magos.",
+          "en": "The kids are writing their letter to the Three Wise Men."
+        },
+        {
+          "es": "¿Quién va a traer el roscón?",
+          "en": "Who's going to bring the roscón?"
+        },
+        {
+          "es": "Gracias por invitarnos, eres un anfitrión estupendo.",
+          "en": "Thanks for having us, you're a great host."
+        },
+        {
+          "es": "Vamos a asar el cordero en el horno.",
+          "en": "We're going to roast the lamb in the oven."
+        },
+        {
+          "es": "Pon la estrella en lo alto del árbol.",
+          "en": "Put the star on top of the tree."
+        },
+        {
+          "es": "Abrimos una botella de cava a medianoche.",
+          "en": "We open a bottle of cava at midnight."
+        },
+        {
+          "es": "Te mando una felicitación por WhatsApp.",
+          "en": "I'll send you a holiday greeting on WhatsApp."
+        },
+        {
+          "es": "Estos polvorones están buenísimos.",
+          "en": "These polvorones are delicious."
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "words": [
         {
