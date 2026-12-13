@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-14",
+      "words": [
+        {
+          "es": "el malentendido",
+          "en": "misunderstanding"
+        },
+        {
+          "es": "la disculpa",
+          "en": "apology"
+        },
+        {
+          "es": "perdonar",
+          "en": "to forgive"
+        },
+        {
+          "es": "la confianza",
+          "en": "trust"
+        },
+        {
+          "es": "el consejo",
+          "en": "(piece of) advice"
+        },
+        {
+          "es": "el cumplido",
+          "en": "compliment"
+        },
+        {
+          "es": "la discusión",
+          "en": "argument"
+        },
+        {
+          "es": "hacer las paces",
+          "en": "to make up (after a fight)"
+        },
+        {
+          "es": "el apoyo",
+          "en": "support"
+        },
+        {
+          "es": "prometer",
+          "en": "to promise"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "Creo que ha sido un malentendido.",
+          "en": "I think it was a misunderstanding."
+        },
+        {
+          "es": "Te pido disculpas por llegar tarde.",
+          "en": "I apologize for being late."
+        },
+        {
+          "es": "Perdona, no quería molestarte.",
+          "en": "Sorry, I didn't mean to bother you."
+        },
+        {
+          "es": "Tengo plena confianza en ti.",
+          "en": "I have complete trust in you."
+        },
+        {
+          "es": "¿Me puedes dar un consejo?",
+          "en": "Can you give me some advice?"
+        },
+        {
+          "es": "Gracias por el cumplido.",
+          "en": "Thanks for the compliment."
+        },
+        {
+          "es": "Tuvimos una discusión, pero ya hicimos las paces.",
+          "en": "We had an argument, but we already made up."
+        },
+        {
+          "es": "Muchas gracias por tu apoyo.",
+          "en": "Thank you so much for your support."
+        },
+        {
+          "es": "Te prometo que no volverá a pasar.",
+          "en": "I promise it won't happen again."
+        },
+        {
+          "es": "No te lo tomes a mal.",
+          "en": "Don't take it the wrong way."
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "words": [
         {
