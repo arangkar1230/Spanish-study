@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-15",
+      "words": [
+        {
+          "es": "la comunidad de vecinos",
+          "en": "residents' association"
+        },
+        {
+          "es": "el portal",
+          "en": "building entrance / lobby"
+        },
+        {
+          "es": "el contador",
+          "en": "meter (water, gas, electricity)"
+        },
+        {
+          "es": "la factura de la luz",
+          "en": "electricity bill"
+        },
+        {
+          "es": "el cerrojo",
+          "en": "bolt (lock)"
+        },
+        {
+          "es": "la azotea",
+          "en": "rooftop terrace"
+        },
+        {
+          "es": "barrer",
+          "en": "to sweep"
+        },
+        {
+          "es": "el trapo",
+          "en": "cloth, rag"
+        },
+        {
+          "es": "la lejía",
+          "en": "bleach"
+        },
+        {
+          "es": "el cubo de basura",
+          "en": "trash can"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¿Puedes sacar el cubo de basura esta noche?",
+          "en": "Can you take out the trash can tonight?"
+        },
+        {
+          "es": "Te espero en el portal a las ocho.",
+          "en": "I'll wait for you at the building entrance at eight."
+        },
+        {
+          "es": "La factura de la luz ha subido mucho este mes.",
+          "en": "The electricity bill has gone up a lot this month."
+        },
+        {
+          "es": "Hay una reunión de la comunidad de vecinos el jueves.",
+          "en": "There's a residents' association meeting on Thursday."
+        },
+        {
+          "es": "¿Has echado el cerrojo?",
+          "en": "Did you bolt the door?"
+        },
+        {
+          "es": "Voy a barrer la cocina antes de cenar.",
+          "en": "I'm going to sweep the kitchen before dinner."
+        },
+        {
+          "es": "Pásame un trapo, se me ha caído el café.",
+          "en": "Hand me a cloth, I spilled the coffee."
+        },
+        {
+          "es": "No mezcles la lejía con otros productos.",
+          "en": "Don't mix bleach with other products."
+        },
+        {
+          "es": "Desde la azotea se ve toda la ciudad.",
+          "en": "You can see the whole city from the rooftop."
+        },
+        {
+          "es": "Esta semana me toca a mí limpiar.",
+          "en": "It's my turn to clean this week."
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "words": [
         {
