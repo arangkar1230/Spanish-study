@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-16",
+      "words": [
+        {
+          "es": "tender la ropa",
+          "en": "to hang out the laundry"
+        },
+        {
+          "es": "la pinza",
+          "en": "clothespin; clip"
+        },
+        {
+          "es": "el suavizante",
+          "en": "fabric softener"
+        },
+        {
+          "es": "encoger",
+          "en": "to shrink"
+        },
+        {
+          "es": "desteñir",
+          "en": "to fade; to run (color)"
+        },
+        {
+          "es": "el pijama",
+          "en": "pajamas"
+        },
+        {
+          "es": "el bostezo",
+          "en": "yawn"
+        },
+        {
+          "es": "el agobio",
+          "en": "stress; feeling overwhelmed"
+        },
+        {
+          "es": "ilusionado",
+          "en": "excited; looking forward (to)"
+        },
+        {
+          "es": "el orgullo",
+          "en": "pride"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¿Me ayudas a tender la ropa?",
+          "en": "Can you help me hang out the laundry?"
+        },
+        {
+          "es": "Este jersey ha encogido en la lavadora.",
+          "en": "This sweater shrank in the washing machine."
+        },
+        {
+          "es": "Lava la camiseta roja aparte, que destiñe.",
+          "en": "Wash the red T-shirt separately; the color runs."
+        },
+        {
+          "es": "Se me ha acabado el suavizante.",
+          "en": "I've run out of fabric softener."
+        },
+        {
+          "es": "Todavía estoy en pijama.",
+          "en": "I'm still in my pajamas."
+        },
+        {
+          "es": "Perdona el bostezo, he dormido fatal.",
+          "en": "Sorry for yawning, I slept terribly."
+        },
+        {
+          "es": "Estoy muy ilusionado con el viaje.",
+          "en": "I'm really excited about the trip."
+        },
+        {
+          "es": "¡Qué agobio! Tengo mil cosas que hacer.",
+          "en": "How stressful! I have a thousand things to do."
+        },
+        {
+          "es": "Siento mucho orgullo por mi equipo.",
+          "en": "I feel very proud of my team."
+        },
+        {
+          "es": "No te agobies, vamos paso a paso.",
+          "en": "Don't stress, let's take it step by step."
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "words": [
         {
