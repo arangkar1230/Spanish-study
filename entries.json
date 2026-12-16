@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-17",
+      "words": [
+        {
+          "es": "por cierto",
+          "en": "by the way"
+        },
+        {
+          "es": "a lo mejor",
+          "en": "maybe, perhaps"
+        },
+        {
+          "es": "de hecho",
+          "en": "in fact, actually"
+        },
+        {
+          "es": "en realidad",
+          "en": "really, in reality"
+        },
+        {
+          "es": "de todos modos",
+          "en": "anyway, in any case"
+        },
+        {
+          "es": "darse cuenta (de)",
+          "en": "to realize, to notice"
+        },
+        {
+          "es": "acordarse (de)",
+          "en": "to remember"
+        },
+        {
+          "es": "enterarse (de)",
+          "en": "to find out, to hear about"
+        },
+        {
+          "es": "hacer falta",
+          "en": "to be necessary, to need"
+        },
+        {
+          "es": "dar igual",
+          "en": "to not matter, to be all the same"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "Por cierto, ¿qué tal tu entrevista?",
+          "en": "By the way, how did your interview go?"
+        },
+        {
+          "es": "A lo mejor llego un poco tarde.",
+          "en": "Maybe I'll arrive a little late."
+        },
+        {
+          "es": "De hecho, ya lo he terminado.",
+          "en": "In fact, I've already finished it."
+        },
+        {
+          "es": "En realidad, no es tan difícil.",
+          "en": "Actually, it isn't that difficult."
+        },
+        {
+          "es": "De todos modos, gracias por avisar.",
+          "en": "Anyway, thanks for letting me know."
+        },
+        {
+          "es": "No me di cuenta de la hora.",
+          "en": "I didn't notice the time."
+        },
+        {
+          "es": "¿Te acuerdas de su nombre?",
+          "en": "Do you remember his/her name?"
+        },
+        {
+          "es": "¿Te has enterado de la noticia?",
+          "en": "Have you heard the news?"
+        },
+        {
+          "es": "No hace falta que vengas.",
+          "en": "You don't need to come."
+        },
+        {
+          "es": "Me da igual, elige tú.",
+          "en": "I don't mind, you choose."
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "words": [
         {
