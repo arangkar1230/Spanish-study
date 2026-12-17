@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-18",
+      "words": [
+        {
+          "es": "tener ganas de",
+          "en": "to feel like / to look forward to"
+        },
+        {
+          "es": "acabar de (+ infinitivo)",
+          "en": "to have just (done something)"
+        },
+        {
+          "es": "volver a (+ infinitivo)",
+          "en": "to do (something) again"
+        },
+        {
+          "es": "estar a punto de",
+          "en": "to be about to"
+        },
+        {
+          "es": "echar una mano",
+          "en": "to give/lend a hand"
+        },
+        {
+          "es": "hacer caso (a)",
+          "en": "to listen to / pay attention to (someone)"
+        },
+        {
+          "es": "tener prisa",
+          "en": "to be in a hurry"
+        },
+        {
+          "es": "de repente",
+          "en": "suddenly"
+        },
+        {
+          "es": "por si acaso",
+          "en": "just in case"
+        },
+        {
+          "es": "mientras tanto",
+          "en": "meanwhile / in the meantime"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "Tengo muchas ganas de verte.",
+          "en": "I'm really looking forward to seeing you."
+        },
+        {
+          "es": "Acabo de llegar a la oficina.",
+          "en": "I've just arrived at the office."
+        },
+        {
+          "es": "¿Puedes volver a enviarme el archivo?",
+          "en": "Can you send me the file again?"
+        },
+        {
+          "es": "Estoy a punto de salir, te llamo luego.",
+          "en": "I'm about to leave, I'll call you later."
+        },
+        {
+          "es": "¿Me echas una mano con las maletas?",
+          "en": "Can you give me a hand with the suitcases?"
+        },
+        {
+          "es": "Hazme caso, es mejor reservar antes.",
+          "en": "Listen to me, it's better to book in advance."
+        },
+        {
+          "es": "Lo siento, tengo prisa.",
+          "en": "Sorry, I'm in a hurry."
+        },
+        {
+          "es": "De repente, se fue la luz.",
+          "en": "Suddenly, the power went out."
+        },
+        {
+          "es": "Lleva un paraguas por si acaso.",
+          "en": "Take an umbrella just in case."
+        },
+        {
+          "es": "Mientras tanto, voy a preparar el café.",
+          "en": "Meanwhile, I'm going to make the coffee."
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "words": [
         {
