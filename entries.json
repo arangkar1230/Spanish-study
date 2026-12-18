@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-19",
+      "words": [
+        {
+          "es": "el cachorro",
+          "en": "puppy"
+        },
+        {
+          "es": "el gatito",
+          "en": "kitten"
+        },
+        {
+          "es": "la correa",
+          "en": "leash"
+        },
+        {
+          "es": "el collar",
+          "en": "collar"
+        },
+        {
+          "es": "el pienso",
+          "en": "dry pet food"
+        },
+        {
+          "es": "ladrar",
+          "en": "to bark"
+        },
+        {
+          "es": "maullar",
+          "en": "to meow"
+        },
+        {
+          "es": "adoptar",
+          "en": "to adopt"
+        },
+        {
+          "es": "vacunar",
+          "en": "to vaccinate"
+        },
+        {
+          "es": "la pulga",
+          "en": "flea"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¿Lleva el collar con su nombre?",
+          "en": "Is he wearing the collar with his name on it?"
+        },
+        {
+          "es": "Hemos adoptado un cachorro del refugio.",
+          "en": "We've adopted a puppy from the shelter."
+        },
+        {
+          "es": "No olvides ponerle la correa antes de salir.",
+          "en": "Don't forget to put his leash on before going out."
+        },
+        {
+          "es": "El gatito maúlla cuando tiene hambre.",
+          "en": "The kitten meows when it's hungry."
+        },
+        {
+          "es": "Se nos ha acabado el pienso; tengo que comprar más.",
+          "en": "We've run out of pet food; I need to buy more."
+        },
+        {
+          "es": "Mi perro ladra cada vez que suena el timbre.",
+          "en": "My dog barks every time the doorbell rings."
+        },
+        {
+          "es": "Hay que vacunarlo antes de los tres meses.",
+          "en": "He needs to be vaccinated before he's three months old."
+        },
+        {
+          "es": "Creo que tiene pulgas; no para de rascarse.",
+          "en": "I think he has fleas; he won't stop scratching."
+        },
+        {
+          "es": "¿Me cuidas al perro este fin de semana?",
+          "en": "Can you look after my dog this weekend?"
+        },
+        {
+          "es": "¡Qué mono! ¿Cómo se llama?",
+          "en": "How cute! What's its name?"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "words": [
         {
