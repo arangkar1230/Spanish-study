@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-20",
+      "words": [
+        {
+          "es": "la vajilla",
+          "en": "dishes, tableware"
+        },
+        {
+          "es": "la copa",
+          "en": "wine glass, stemmed glass"
+        },
+        {
+          "es": "servir",
+          "en": "to serve"
+        },
+        {
+          "es": "recalentar",
+          "en": "to reheat"
+        },
+        {
+          "es": "las sobras",
+          "en": "leftovers"
+        },
+        {
+          "es": "el cordero",
+          "en": "lamb"
+        },
+        {
+          "es": "el marisco",
+          "en": "seafood, shellfish"
+        },
+        {
+          "es": "los langostinos",
+          "en": "prawns"
+        },
+        {
+          "es": "el lazo",
+          "en": "bow, ribbon"
+        },
+        {
+          "es": "la lista de deseos",
+          "en": "wish list"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¿Te sirvo un poco más?",
+          "en": "Can I serve you a bit more?"
+        },
+        {
+          "es": "Voy a recalentar las sobras para la cena.",
+          "en": "I'm going to reheat the leftovers for dinner."
+        },
+        {
+          "es": "¿Dónde guardas la vajilla buena?",
+          "en": "Where do you keep the good dishes?"
+        },
+        {
+          "es": "Pon las copas en la mesa, por favor.",
+          "en": "Put the glasses on the table, please."
+        },
+        {
+          "es": "No como marisco, ¿hay otra opción?",
+          "en": "I don't eat seafood. Is there another option?"
+        },
+        {
+          "es": "El cordero está riquísimo.",
+          "en": "The lamb is delicious."
+        },
+        {
+          "es": "Sobró mucha comida de anoche.",
+          "en": "There was a lot of food left over from last night."
+        },
+        {
+          "es": "¿Ya has hecho tu lista de deseos?",
+          "en": "Have you made your wish list yet?"
+        },
+        {
+          "es": "Me encanta cómo has puesto el lazo.",
+          "en": "I love how you tied the bow."
+        },
+        {
+          "es": "Brindemos por un año nuevo lleno de salud.",
+          "en": "Let's toast to a new year full of health."
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "words": [
         {
