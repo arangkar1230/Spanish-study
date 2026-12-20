@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-21",
+      "words": [
+        {
+          "es": "el pavo",
+          "en": "turkey"
+        },
+        {
+          "es": "la sidra",
+          "en": "cider"
+        },
+        {
+          "es": "la tarjeta navideña",
+          "en": "Christmas card"
+        },
+        {
+          "es": "las botas",
+          "en": "boots"
+        },
+        {
+          "es": "nevar",
+          "en": "to snow"
+        },
+        {
+          "es": "probarse",
+          "en": "to try on (clothes)"
+        },
+        {
+          "es": "las rebajas",
+          "en": "sales, discounts (season)"
+        },
+        {
+          "es": "despedirse (de)",
+          "en": "to say goodbye (to)"
+        },
+        {
+          "es": "repartir",
+          "en": "to hand out, to share out"
+        },
+        {
+          "es": "el premio gordo",
+          "en": "the jackpot, top prize"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "Mañana es el sorteo de Navidad. ¿Has comprado lotería?",
+          "en": "Tomorrow is the Christmas lottery draw. Have you bought a ticket?"
+        },
+        {
+          "es": "Ojalá nos toque el premio gordo este año.",
+          "en": "I hope we win the jackpot this year."
+        },
+        {
+          "es": "¿Puedo probarme estas botas en una talla más grande?",
+          "en": "Can I try these boots on in a bigger size?"
+        },
+        {
+          "es": "Las rebajas empiezan después de Reyes.",
+          "en": "The sales start after Epiphany (January 6)."
+        },
+        {
+          "es": "Dicen que va a nevar este fin de semana.",
+          "en": "They say it's going to snow this weekend."
+        },
+        {
+          "es": "Este año vamos a cocinar pavo para la cena.",
+          "en": "This year we're going to cook turkey for dinner."
+        },
+        {
+          "es": "Todavía tengo que escribir las tarjetas navideñas.",
+          "en": "I still have to write the Christmas cards."
+        },
+        {
+          "es": "¿Quieres un vaso de sidra?",
+          "en": "Would you like a glass of cider?"
+        },
+        {
+          "es": "Me voy ya. Tengo que despedirme de todos.",
+          "en": "I'm leaving now. I have to say goodbye to everyone."
+        },
+        {
+          "es": "¿Me ayudas a repartir los regalos?",
+          "en": "Will you help me hand out the presents?"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "words": [
         {
