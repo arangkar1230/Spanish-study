@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-22",
+      "words": [
+        {
+          "es": "el logro",
+          "en": "achievement"
+        },
+        {
+          "es": "el fracaso",
+          "en": "failure"
+        },
+        {
+          "es": "superar",
+          "en": "to overcome"
+        },
+        {
+          "es": "el hábito",
+          "en": "habit"
+        },
+        {
+          "es": "mejorar",
+          "en": "to improve"
+        },
+        {
+          "es": "el esfuerzo",
+          "en": "effort"
+        },
+        {
+          "es": "lograr",
+          "en": "to achieve, to manage to"
+        },
+        {
+          "es": "la meta",
+          "en": "goal"
+        },
+        {
+          "es": "hacer balance (de)",
+          "en": "to take stock (of), to review"
+        },
+        {
+          "es": "la constancia",
+          "en": "consistency, perseverance"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "Este año ha sido duro, pero he aprendido mucho.",
+          "en": "This year has been tough, but I've learned a lot."
+        },
+        {
+          "es": "Mi mayor logro de este año fue cambiar de trabajo.",
+          "en": "My biggest achievement this year was changing jobs."
+        },
+        {
+          "es": "¿Cuál es tu meta para el año que viene?",
+          "en": "What's your goal for next year?"
+        },
+        {
+          "es": "Quiero mejorar mi español con un poco de esfuerzo cada día.",
+          "en": "I want to improve my Spanish with a little effort every day."
+        },
+        {
+          "es": "Lo importante es no rendirse.",
+          "en": "The important thing is not to give up."
+        },
+        {
+          "es": "Al final logré superar el miedo a hablar en público.",
+          "en": "In the end I managed to overcome my fear of public speaking."
+        },
+        {
+          "es": "Crear un hábito nuevo cuesta unas semanas.",
+          "en": "Building a new habit takes a few weeks."
+        },
+        {
+          "es": "Con constancia, todo es posible.",
+          "en": "With consistency, anything is possible."
+        },
+        {
+          "es": "Un fracaso no es el fin del mundo.",
+          "en": "A failure isn't the end of the world."
+        },
+        {
+          "es": "¿Hacemos balance del año durante la cena?",
+          "en": "Shall we look back on the year over dinner?"
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "words": [
         {
