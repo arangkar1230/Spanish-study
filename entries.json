@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-23",
+      "words": [
+        {
+          "es": "la caja de cartón",
+          "en": "cardboard box"
+        },
+        {
+          "es": "el embalaje",
+          "en": "packaging"
+        },
+        {
+          "es": "el plástico de burbujas",
+          "en": "bubble wrap"
+        },
+        {
+          "es": "el celo",
+          "en": "sticky tape (Spain)"
+        },
+        {
+          "es": "el peso",
+          "en": "weight"
+        },
+        {
+          "es": "el plazo de entrega",
+          "en": "delivery time"
+        },
+        {
+          "es": "el punto de recogida",
+          "en": "pickup point"
+        },
+        {
+          "es": "certificado",
+          "en": "registered (mail)"
+        },
+        {
+          "es": "el acuse de recibo",
+          "en": "proof of delivery / return receipt"
+        },
+        {
+          "es": "pegar",
+          "en": "to stick, to glue"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¿Cuánto cuesta enviar este paquete a Corea?",
+          "en": "How much does it cost to send this package to Korea?"
+        },
+        {
+          "es": "Necesito una caja de cartón un poco más grande.",
+          "en": "I need a slightly bigger cardboard box."
+        },
+        {
+          "es": "¿Me puede dar un poco de plástico de burbujas? Es frágil.",
+          "en": "Could you give me some bubble wrap? It's fragile."
+        },
+        {
+          "es": "¿Tiene celo? Quiero cerrar bien la caja.",
+          "en": "Do you have tape? I want to seal the box properly."
+        },
+        {
+          "es": "¿Cuál es el plazo de entrega para Navidad?",
+          "en": "What's the delivery time for Christmas?"
+        },
+        {
+          "es": "Prefiero enviarlo certificado, por si acaso.",
+          "en": "I'd rather send it by registered mail, just in case."
+        },
+        {
+          "es": "¿Llegará antes del día veinticinco?",
+          "en": "Will it arrive before the 25th?"
+        },
+        {
+          "es": "Puede recogerlo en el punto de recogida más cercano.",
+          "en": "You can pick it up at the nearest pickup point."
+        },
+        {
+          "es": "El paquete pesa más de dos kilos.",
+          "en": "The package weighs more than two kilos."
+        },
+        {
+          "es": "¿Dónde pego la etiqueta con la dirección?",
+          "en": "Where do I stick the label with the address?"
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "words": [
         {
