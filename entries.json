@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-24",
+      "words": [
+        {
+          "es": "acampar",
+          "en": "to camp"
+        },
+        {
+          "es": "el saco de dormir",
+          "en": "sleeping bag"
+        },
+        {
+          "es": "la hoguera",
+          "en": "campfire, bonfire"
+        },
+        {
+          "es": "el mosquito",
+          "en": "mosquito"
+        },
+        {
+          "es": "el repelente",
+          "en": "(insect) repellent"
+        },
+        {
+          "es": "el sendero",
+          "en": "trail, path"
+        },
+        {
+          "es": "la caminata",
+          "en": "hike, long walk"
+        },
+        {
+          "es": "la cumbre",
+          "en": "summit, peak"
+        },
+        {
+          "es": "el amanecer",
+          "en": "sunrise, dawn"
+        },
+        {
+          "es": "la brújula",
+          "en": "compass"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¿Se puede acampar aquí?",
+          "en": "Can we camp here?"
+        },
+        {
+          "es": "No te olvides del saco de dormir.",
+          "en": "Don't forget the sleeping bag."
+        },
+        {
+          "es": "Está prohibido hacer hogueras en el bosque.",
+          "en": "Making campfires in the forest is prohibited."
+        },
+        {
+          "es": "Me han picado los mosquitos.",
+          "en": "The mosquitoes have bitten me."
+        },
+        {
+          "es": "¿Tienes repelente?",
+          "en": "Do you have (insect) repellent?"
+        },
+        {
+          "es": "¿Este sendero lleva al lago?",
+          "en": "Does this trail lead to the lake?"
+        },
+        {
+          "es": "¿Vamos de caminata el sábado?",
+          "en": "Shall we go for a hike on Saturday?"
+        },
+        {
+          "es": "Ya casi llegamos a la cumbre.",
+          "en": "We're almost at the summit."
+        },
+        {
+          "es": "Quiero levantarme temprano para ver el amanecer.",
+          "en": "I want to get up early to see the sunrise."
+        },
+        {
+          "es": "Creo que nos hemos perdido.",
+          "en": "I think we've gotten lost."
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "words": [
         {
