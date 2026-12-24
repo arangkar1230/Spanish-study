@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-25",
+      "words": [
+        {
+          "es": "el huerto",
+          "en": "vegetable garden"
+        },
+        {
+          "es": "la regadera",
+          "en": "watering can"
+        },
+        {
+          "es": "la manguera",
+          "en": "garden hose"
+        },
+        {
+          "es": "el césped",
+          "en": "lawn, grass"
+        },
+        {
+          "es": "la raíz",
+          "en": "root"
+        },
+        {
+          "es": "la rama",
+          "en": "branch"
+        },
+        {
+          "es": "podar",
+          "en": "to prune, to trim"
+        },
+        {
+          "es": "marchitarse",
+          "en": "to wilt, to wither"
+        },
+        {
+          "es": "el girasol",
+          "en": "sunflower"
+        },
+        {
+          "es": "la pala",
+          "en": "shovel"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "Mis abuelos tienen un huerto con tomates y lechugas.",
+          "en": "My grandparents have a vegetable garden with tomatoes and lettuce."
+        },
+        {
+          "es": "¿Me pasas la regadera, por favor?",
+          "en": "Can you pass me the watering can, please?"
+        },
+        {
+          "es": "Hay que regar las plantas todos los días en verano.",
+          "en": "You have to water the plants every day in summer."
+        },
+        {
+          "es": "No pises el césped, que está recién cortado.",
+          "en": "Don't step on the lawn; it was just cut."
+        },
+        {
+          "es": "Las flores se marchitaron porque no les di agua.",
+          "en": "The flowers wilted because I didn't give them water."
+        },
+        {
+          "es": "En invierno es mejor podar los árboles frutales.",
+          "en": "In winter it's better to prune the fruit trees."
+        },
+        {
+          "es": "Las raíces de este árbol son muy profundas.",
+          "en": "This tree's roots are very deep."
+        },
+        {
+          "es": "Una rama se cayó por el viento anoche.",
+          "en": "A branch fell because of the wind last night."
+        },
+        {
+          "es": "¿Dónde guardas la pala y la manguera?",
+          "en": "Where do you keep the shovel and the hose?"
+        },
+        {
+          "es": "Los girasoles siempre miran hacia el sol.",
+          "en": "Sunflowers always face the sun."
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "words": [
         {
