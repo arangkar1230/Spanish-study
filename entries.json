@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-26",
+      "words": [
+        {
+          "es": "la resaca",
+          "en": "hangover"
+        },
+        {
+          "es": "el atracón",
+          "en": "binge (eating too much)"
+        },
+        {
+          "es": "estrenar",
+          "en": "to use or wear for the first time"
+        },
+        {
+          "es": "la pereza",
+          "en": "laziness"
+        },
+        {
+          "es": "la bandeja de entrada",
+          "en": "inbox"
+        },
+        {
+          "es": "la reclamación",
+          "en": "formal complaint / claim"
+        },
+        {
+          "es": "el recargo",
+          "en": "surcharge / extra charge"
+        },
+        {
+          "es": "la batidora",
+          "en": "blender"
+        },
+        {
+          "es": "el bono",
+          "en": "voucher / pass"
+        },
+        {
+          "es": "la cuesta de enero",
+          "en": "the January money squeeze"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "Ayer me di un atracón de turrón.",
+          "en": "Yesterday I stuffed myself with turrón."
+        },
+        {
+          "es": "Hoy tengo un poco de resaca.",
+          "en": "I have a bit of a hangover today."
+        },
+        {
+          "es": "Voy a estrenar el jersey que me regalaste.",
+          "en": "I'm going to wear the sweater you gave me for the first time."
+        },
+        {
+          "es": "¡Qué pereza volver al trabajo!",
+          "en": "I really don't feel like going back to work!"
+        },
+        {
+          "es": "Tengo la bandeja de entrada llena de correos.",
+          "en": "My inbox is full of emails."
+        },
+        {
+          "es": "Quiero poner una reclamación, por favor.",
+          "en": "I'd like to file a complaint, please."
+        },
+        {
+          "es": "¿Hay algún recargo por pagar con tarjeta?",
+          "en": "Is there a surcharge for paying by card?"
+        },
+        {
+          "es": "¿Puedo cambiar este regalo por un bono?",
+          "en": "Can I exchange this gift for a voucher?"
+        },
+        {
+          "es": "Este año la cuesta de enero va a ser dura.",
+          "en": "This year the January money squeeze is going to be tough."
+        },
+        {
+          "es": "No te preocupes, todavía nos quedan sobras.",
+          "en": "Don't worry, we still have leftovers."
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "words": [
         {
