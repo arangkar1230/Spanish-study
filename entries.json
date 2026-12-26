@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-27",
+      "words": [
+        {
+          "es": "el ajedrez",
+          "en": "chess"
+        },
+        {
+          "es": "el rompecabezas",
+          "en": "jigsaw puzzle"
+        },
+        {
+          "es": "el dado",
+          "en": "die (pl. dice)"
+        },
+        {
+          "es": "la baraja",
+          "en": "deck of cards"
+        },
+        {
+          "es": "el tablero",
+          "en": "board (game board)"
+        },
+        {
+          "es": "la ficha",
+          "en": "game piece / token"
+        },
+        {
+          "es": "empatar",
+          "en": "to tie, to draw (in a game)"
+        },
+        {
+          "es": "hacer trampa",
+          "en": "to cheat"
+        },
+        {
+          "es": "el crucigrama",
+          "en": "crossword"
+        },
+        {
+          "es": "apuntarse (a)",
+          "en": "to sign up (for), to join in"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¿Jugamos una partida de ajedrez?",
+          "en": "Shall we play a game of chess?"
+        },
+        {
+          "es": "Te toca tirar el dado.",
+          "en": "It's your turn to roll the die."
+        },
+        {
+          "es": "¿Quién baraja las cartas?",
+          "en": "Who's shuffling the cards?"
+        },
+        {
+          "es": "Falta una ficha en este juego.",
+          "en": "There's a piece missing from this game."
+        },
+        {
+          "es": "¡No hagas trampa!",
+          "en": "Don't cheat!"
+        },
+        {
+          "es": "Hemos empatado otra vez.",
+          "en": "We've tied again."
+        },
+        {
+          "es": "Me encanta hacer rompecabezas en invierno.",
+          "en": "I love doing jigsaw puzzles in winter."
+        },
+        {
+          "es": "¿Me ayudas con el crucigrama?",
+          "en": "Will you help me with the crossword?"
+        },
+        {
+          "es": "¿Te apuntas a jugar con nosotros?",
+          "en": "Do you want to join us and play?"
+        },
+        {
+          "es": "Pon el tablero en la mesa, por favor.",
+          "en": "Put the board on the table, please."
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "words": [
         {
