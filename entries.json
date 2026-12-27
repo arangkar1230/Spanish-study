@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-28",
+      "words": [
+        {
+          "es": "la suerte",
+          "en": "luck"
+        },
+        {
+          "es": "el reloj",
+          "en": "clock; watch"
+        },
+        {
+          "es": "el champán",
+          "en": "champagne"
+        },
+        {
+          "es": "la felicidad",
+          "en": "happiness"
+        },
+        {
+          "es": "la corbata",
+          "en": "tie (necktie)"
+        },
+        {
+          "es": "la madrugada",
+          "en": "early morning; small hours (after midnight)"
+        },
+        {
+          "es": "el regreso",
+          "en": "return (coming back)"
+        },
+        {
+          "es": "cumplir",
+          "en": "to fulfill; to keep (a promise); to turn (an age)"
+        },
+        {
+          "es": "repasar",
+          "en": "to review; to go over"
+        },
+        {
+          "es": "la salud",
+          "en": "health"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¡Buena suerte con el examen!",
+          "en": "Good luck with the exam!"
+        },
+        {
+          "es": "¿Qué hora es? Mi reloj está parado.",
+          "en": "What time is it? My watch has stopped."
+        },
+        {
+          "es": "Vamos a abrir el champán a medianoche.",
+          "en": "We're going to open the champagne at midnight."
+        },
+        {
+          "es": "Te deseo mucha salud y felicidad.",
+          "en": "I wish you lots of health and happiness."
+        },
+        {
+          "es": "¿Tengo que llevar corbata a la cena?",
+          "en": "Do I have to wear a tie to the dinner?"
+        },
+        {
+          "es": "Llegamos a casa a las tres de la madrugada.",
+          "en": "We got home at three in the morning."
+        },
+        {
+          "es": "¿Cuándo es tu vuelo de regreso?",
+          "en": "When is your return flight?"
+        },
+        {
+          "es": "Este año quiero cumplir mis propósitos.",
+          "en": "This year I want to keep my resolutions."
+        },
+        {
+          "es": "Voy a repasar el vocabulario antes de dormir.",
+          "en": "I'm going to review the vocabulary before going to sleep."
+        },
+        {
+          "es": "¡Salud! Por un año nuevo lleno de cosas buenas.",
+          "en": "Cheers! To a new year full of good things."
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "words": [
         {
