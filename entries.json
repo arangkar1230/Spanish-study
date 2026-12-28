@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-29",
+      "words": [
+        {
+          "es": "los fuegos artificiales",
+          "en": "fireworks"
+        },
+        {
+          "es": "el confeti",
+          "en": "confetti"
+        },
+        {
+          "es": "la serpentina",
+          "en": "streamer (paper party streamer)"
+        },
+        {
+          "es": "el cotillón",
+          "en": "New Year's Eve party (or party favors)"
+        },
+        {
+          "es": "el petardo",
+          "en": "firecracker"
+        },
+        {
+          "es": "esquiar",
+          "en": "to ski"
+        },
+        {
+          "es": "el remonte",
+          "en": "ski lift"
+        },
+        {
+          "es": "el forro polar",
+          "en": "fleece (jacket)"
+        },
+        {
+          "es": "congelarse",
+          "en": "to freeze / to be freezing"
+        },
+        {
+          "es": "la bolsa de agua caliente",
+          "en": "hot-water bottle"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¿Dónde vemos los fuegos artificiales esta noche?",
+          "en": "Where are we watching the fireworks tonight?"
+        },
+        {
+          "es": "Todavía hay confeti por todo el suelo.",
+          "en": "There's still confetti all over the floor."
+        },
+        {
+          "es": "¿Me ayudas a colgar las serpentinas?",
+          "en": "Can you help me hang the streamers?"
+        },
+        {
+          "es": "Cuidado con los petardos, que asustan al perro.",
+          "en": "Careful with the firecrackers, they scare the dog."
+        },
+        {
+          "es": "¿Sabes esquiar o es tu primera vez?",
+          "en": "Do you know how to ski, or is it your first time?"
+        },
+        {
+          "es": "La cola del remonte es larguísima.",
+          "en": "The line for the ski lift is really long."
+        },
+        {
+          "es": "Ponte el forro polar, que hace mucho frío.",
+          "en": "Put on your fleece, it's really cold."
+        },
+        {
+          "es": "Me estoy congelando. ¿Entramos?",
+          "en": "I'm freezing. Shall we go inside?"
+        },
+        {
+          "es": "Pide un deseo antes de las doce.",
+          "en": "Make a wish before midnight."
+        },
+        {
+          "es": "¿Qué planes tienes para fin de año?",
+          "en": "What are your plans for New Year's Eve?"
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "words": [
         {
