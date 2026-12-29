@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-30",
+      "words": [
+        {
+          "es": "la víspera",
+          "en": "the eve, the day before"
+        },
+        {
+          "es": "la medianoche",
+          "en": "midnight"
+        },
+        {
+          "es": "el deseo",
+          "en": "wish"
+        },
+        {
+          "es": "la multitud",
+          "en": "crowd"
+        },
+        {
+          "es": "el traje",
+          "en": "suit (clothing)"
+        },
+        {
+          "es": "el vestido de fiesta",
+          "en": "party dress"
+        },
+        {
+          "es": "el guardarropa",
+          "en": "cloakroom"
+        },
+        {
+          "es": "la parada de taxis",
+          "en": "taxi stand"
+        },
+        {
+          "es": "planificar",
+          "en": "to plan"
+        },
+        {
+          "es": "gratis",
+          "en": "free (of charge)"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "Mañana es la víspera de Año Nuevo.",
+          "en": "Tomorrow is New Year's Eve."
+        },
+        {
+          "es": "¿Qué vas a hacer a medianoche?",
+          "en": "What are you going to do at midnight?"
+        },
+        {
+          "es": "¿Cuál es tu deseo para el año que viene?",
+          "en": "What is your wish for next year?"
+        },
+        {
+          "es": "Había una multitud enorme en la plaza.",
+          "en": "There was a huge crowd in the square."
+        },
+        {
+          "es": "¿Tengo que llevar traje o puedo ir informal?",
+          "en": "Do I have to wear a suit or can I go casual?"
+        },
+        {
+          "es": "Todavía no he elegido mi vestido de fiesta.",
+          "en": "I still haven't chosen my party dress."
+        },
+        {
+          "es": "¿Puedo dejar el abrigo en el guardarropa?",
+          "en": "Can I leave my coat in the cloakroom?"
+        },
+        {
+          "es": "La parada de taxis está justo al lado del hotel.",
+          "en": "The taxi stand is right next to the hotel."
+        },
+        {
+          "es": "Prefiero planificar la noche con tiempo.",
+          "en": "I prefer to plan the night ahead of time."
+        },
+        {
+          "es": "La entrada es gratis antes de las diez.",
+          "en": "Entry is free before ten o'clock."
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "words": [
         {
