@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2026-12-31",
+      "words": [
+        {
+          "es": "el atardecer",
+          "en": "sunset"
+        },
+        {
+          "es": "la etapa",
+          "en": "stage, phase"
+        },
+        {
+          "es": "la despedida",
+          "en": "farewell, goodbye"
+        },
+        {
+          "es": "la costumbre",
+          "en": "custom, habit"
+        },
+        {
+          "es": "el reencuentro",
+          "en": "reunion (with someone)"
+        },
+        {
+          "es": "el paso",
+          "en": "step"
+        },
+        {
+          "es": "la oportunidad",
+          "en": "opportunity"
+        },
+        {
+          "es": "el comienzo",
+          "en": "beginning, start"
+        },
+        {
+          "es": "el éxito",
+          "en": "success"
+        },
+        {
+          "es": "la sorpresa",
+          "en": "surprise"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "¡Feliz Año Nuevo! Que tengas mucho éxito.",
+          "en": "Happy New Year! I wish you lots of success."
+        },
+        {
+          "es": "Este año ha sido una etapa muy importante para mí.",
+          "en": "This year has been a very important stage for me."
+        },
+        {
+          "es": "En España es costumbre comer doce uvas a medianoche.",
+          "en": "In Spain it's a custom to eat twelve grapes at midnight."
+        },
+        {
+          "es": "Vamos a ver el último atardecer del año.",
+          "en": "Let's watch the last sunset of the year."
+        },
+        {
+          "es": "Cada comienzo es una nueva oportunidad.",
+          "en": "Every beginning is a new opportunity."
+        },
+        {
+          "es": "Paso a paso, voy a mejorar mi español.",
+          "en": "Step by step, I'm going to improve my Spanish."
+        },
+        {
+          "es": "¡Qué sorpresa verte aquí!",
+          "en": "What a surprise to see you here!"
+        },
+        {
+          "es": "No me gustan las despedidas largas.",
+          "en": "I don't like long goodbyes."
+        },
+        {
+          "es": "El reencuentro con mis amigos fue muy emocionante.",
+          "en": "The reunion with my friends was very moving."
+        },
+        {
+          "es": "¿A qué hora empiezan las campanadas?",
+          "en": "What time do the midnight chimes start?"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "words": [
         {
