@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2027-01-01",
+      "words": [
+        {
+          "es": "la rutina",
+          "en": "routine"
+        },
+        {
+          "es": "el bienestar",
+          "en": "well-being"
+        },
+        {
+          "es": "la motivación",
+          "en": "motivation"
+        },
+        {
+          "es": "el equilibrio",
+          "en": "balance"
+        },
+        {
+          "es": "el compromiso",
+          "en": "commitment"
+        },
+        {
+          "es": "proponerse",
+          "en": "to set oneself (a goal)"
+        },
+        {
+          "es": "intentar",
+          "en": "to try"
+        },
+        {
+          "es": "dejar de (+ infinitivo)",
+          "en": "to stop (doing something)"
+        },
+        {
+          "es": "la libreta",
+          "en": "notebook"
+        },
+        {
+          "es": "el festivo",
+          "en": "public holiday"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "Hoy es festivo y casi todo está cerrado.",
+          "en": "Today is a holiday and almost everything is closed."
+        },
+        {
+          "es": "¿Sabes si los supermercados abren hoy?",
+          "en": "Do you know if supermarkets are open today?"
+        },
+        {
+          "es": "Me he propuesto leer un libro al mes.",
+          "en": "I've set myself the goal of reading one book a month."
+        },
+        {
+          "es": "Voy a intentar dejar de usar tanto el móvil.",
+          "en": "I'm going to try to stop using my phone so much."
+        },
+        {
+          "es": "Necesito una rutina más sana.",
+          "en": "I need a healthier routine."
+        },
+        {
+          "es": "Lo apunto en mi libreta para no olvidarlo.",
+          "en": "I'll write it down in my notebook so I don't forget it."
+        },
+        {
+          "es": "Es difícil encontrar el equilibrio entre el trabajo y la vida personal.",
+          "en": "It's hard to find a balance between work and personal life."
+        },
+        {
+          "es": "¿Qué planes tienes para este año?",
+          "en": "What plans do you have for this year?"
+        },
+        {
+          "es": "Hoy no tengo motivación para salir.",
+          "en": "I don't have the motivation to go out today."
+        },
+        {
+          "es": "Poco a poco se llega lejos.",
+          "en": "Little by little, you go far."
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "words": [
         {
