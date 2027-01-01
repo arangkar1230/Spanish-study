@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "date": "2027-01-02",
+      "words": [
+        {
+          "es": "el limpiaparabrisas",
+          "en": "windshield wiper"
+        },
+        {
+          "es": "el cruce",
+          "en": "intersection, crossroads"
+        },
+        {
+          "es": "la velocidad",
+          "en": "speed"
+        },
+        {
+          "es": "el radar",
+          "en": "speed camera"
+        },
+        {
+          "es": "el paso de peatones",
+          "en": "crosswalk, pedestrian crossing"
+        },
+        {
+          "es": "ceder el paso",
+          "en": "to yield, to give way"
+        },
+        {
+          "es": "dar marcha atrás",
+          "en": "to reverse, to back up"
+        },
+        {
+          "es": "el navegador",
+          "en": "GPS, navigation system"
+        },
+        {
+          "es": "la curva",
+          "en": "curve, bend (in the road)"
+        },
+        {
+          "es": "el copiloto",
+          "en": "front-seat passenger, co-pilot"
+        }
+      ],
+      "sentences": [
+        {
+          "es": "Cede el paso a los peatones.",
+          "en": "Give way to pedestrians."
+        },
+        {
+          "es": "Reduce la velocidad, hay un radar.",
+          "en": "Slow down, there's a speed camera."
+        },
+        {
+          "es": "El navegador dice que giremos en el próximo cruce.",
+          "en": "The GPS says we should turn at the next intersection."
+        },
+        {
+          "es": "¿Puedes encender el limpiaparabrisas? No veo nada.",
+          "en": "Can you turn on the wipers? I can't see anything."
+        },
+        {
+          "es": "Cuidado con esta curva, es muy cerrada.",
+          "en": "Careful with this bend, it's very sharp."
+        },
+        {
+          "es": "Da marcha atrás un poco más.",
+          "en": "Back up a little more."
+        },
+        {
+          "es": "Para antes del paso de peatones.",
+          "en": "Stop before the crosswalk."
+        },
+        {
+          "es": "¿Quieres conducir tú o prefieres ir de copiloto?",
+          "en": "Do you want to drive, or would you rather sit in the passenger seat?"
+        },
+        {
+          "es": "¿Cuál es el límite de velocidad aquí?",
+          "en": "What's the speed limit here?"
+        },
+        {
+          "es": "Vamos con tiempo, no hace falta correr.",
+          "en": "We have plenty of time, there's no need to rush."
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "words": [
         {
